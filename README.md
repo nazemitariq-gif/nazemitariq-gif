@@ -41,3 +41,10 @@ A mobile wallet UI/UX redesign created in Figma.
 [View Project Repository](https://github.com/nazemitarq-gif/Fintech-Mobile-Wallet-UI-UX)
 
 [View Interactive Prototype](https://www.figma.com/proto/Cv6jG5fgOhOkc15WJ1l9Bk/Fintech-Mobile-Wallet-App?node-id=0-1&t=dlybEflKniiF7wLM-1)
+
+### 🎨 Fintech Design System & Component Library
+
+A reusable design system with color palettes, typography, and UI components created in Figma.
+
+- [GitHub Repository](https://github.com/nazemitariq-gif/Fintech-Design-System-UI-UX)
+- [View Figma Design](https://www.figma.com/design/8oB4HE2pGhDlbS83mSq9cB/Design-System---component-Library?node-id=1-3&t=3fiADDfrp6mNhAql-1)

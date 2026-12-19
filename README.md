@@ -32,3 +32,12 @@ I'm a Computer Science student interested in software development, web technolog
 - LinkedIn: https://www.linkedin.com/in/tariq-ahmad-nazimi-8b5bb333a/
 
 I'm always interested in learning, collaborating, and working on new projects.
+
+## My Projects
+
+### Fintech Mobile Wallet App Redesign
+A mobile wallet UI/UX redesign created in Figma.
+
+[View Project Repository](https://github.com/nazemitarq-gif/Fintech-Mobile-Wallet-UI-UX)
+
+[View Interactive Prototype](https://www.figma.com/proto/Cv6jG5fgOhOkc15WJ1l9Bk/Fintech-Mobile-Wallet-App?node-id=0-1&t=dlybEflKniiF7wLM-1)
